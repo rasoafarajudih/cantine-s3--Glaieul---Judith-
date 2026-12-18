@@ -13,7 +13,7 @@ Une ligne par demande.
 
 | N° | Date | Outil | Demande (résumé) | Réponse : gardée, modifiée ou rejetée (pourquoi) | Vérification faite | Hash du commit |
 |---|---|---|---|---|---|---|
-| 1 | | |  | | | |
+| 1 | 2026-12-18 | Gemini | Construction de quelques fonctions | modifiée, parce aue trop de syntaxe non appris et non compris | essai dans le terminal | 7647ab4|
 | 2 | | | | | | |
 
 ## Bilan personnel
