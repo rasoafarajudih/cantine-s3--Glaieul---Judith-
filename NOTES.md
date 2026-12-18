@@ -4,11 +4,11 @@
 
 | | Nom et prénom | Numéro d'étudiant | Identifiant GitHub ou GitLab |
 |---|---|---|---|
-| Étudiant A | | ETU | |
-| Étudiant B | | ETU | |
+| Étudiant A | | ETU | 5051 |
+| Étudiant B | | ETU | 4968 |
 
 Adresse du dépôt public : 
-
+https://github.com/rasoafarajudih/cantine-s3--Glaieul---Judith-.git
 ---
 
 ## Aide-mémoire
