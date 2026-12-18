@@ -4,11 +4,19 @@
 
 | | Nom et prénom | Numéro d'étudiant | Identifiant GitHub ou GitLab |
 |---|---|---|---|
+<<<<<<< HEAD
 | Étudiant A |RASOAFARAFENONIANTSA Judith Ideal | 5051 | raoafarajudih |
 | Étudiant B |RAVELOSON Glaieul NArimino | 4968 |ravelosonglaieul-gif |
 
 Adresse du dépôt public : https://github.com/rasoafarajudih/cantine-s3--Glaieul---Judith-.git
 
+=======
+| RASOAFARAFENONIANTSA Judith | Étudiant A | ETU | 5051 |
+| RAVELOSON Glaieul Narimino | Étudiant B | ETU | 4968 |
+
+Adresse du dépôt public : 
+https://github.com/rasoafarajudih/cantine-s3--Glaieul---Judith-.git
+>>>>>>> 40c4a2790f1d7c90683ff0e0822b558447e9ea25
 ---
 
 ## Aide-mémoire
